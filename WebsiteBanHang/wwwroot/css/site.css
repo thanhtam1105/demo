@@ -1,0 +1,229 @@
+﻿:root {
+    --primary-color: #2563eb;
+    --primary-hover: #1d4ed8;
+    --bg-color: #f8fafc;
+    --card-bg: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --radius: 12px;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* =========================================
+   1. NAVBAR & HEADER
+   ========================================= */
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    position: relative;
+    z-index: 1000;
+}
+
+.navbar {
+    background-color: rgba(255, 255, 255, 0.8) !important;
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: var(--primary-color) !important;
+    letter-spacing: -0.025em;
+}
+
+.nav-link {
+    font-weight: 500;
+    color: var(--text-main) !important;
+    transition: color 0.2s;
+}
+
+    .nav-link:hover {
+        color: var(--primary-color) !important;
+    }
+
+/* =========================================
+   2. MAIN LAYOUT
+   ========================================= */
+.main-content {
+    padding-top: 2rem;
+    min-height: calc(100vh - 250px);
+}
+
+@media (max-width: 991.98px) {
+    .main-content {
+        padding-top: 1rem;
+    }
+}
+
+/* =========================================
+   3. HERO SECTION (Trang chủ)
+   ========================================= */
+.hero {
+    /* Đã giảm padding top xuống 40px để đẩy khối chữ lên trên */
+    padding: 40px 0 80px;
+    text-align: center;
+    background: radial-gradient(circle at top right, #eff6ff, transparent), radial-gradient(circle at bottom left, #f5f3ff, transparent);
+    border-radius: 24px;
+    margin-bottom: 3rem;
+}
+
+    .hero h1 {
+        font-size: 3.5rem;
+        font-weight: 800;
+        letter-spacing: -0.05em;
+        margin-bottom: 1.5rem;
+    }
+
+/* =========================================
+   4. PRODUCT CARDS (Thẻ sản phẩm)
+   ========================================= */
+.product-card {
+    background: var(--card-bg);
+    border-radius: var(--radius);
+    border: 1px solid var(--border-color);
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+    .product-card:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-md);
+        border-color: var(--primary-color);
+    }
+
+.product-image-wrapper {
+    aspect-ratio: 4/3;
+    overflow: hidden;
+    background-color: #f1f5f9;
+}
+
+.product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.05);
+}
+
+.product-info {
+    padding: 1.25rem;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.product-category {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+.product-title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    color: var(--text-main);
+}
+
+.product-price {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: var(--primary-color);
+    margin-top: auto;
+}
+
+/* =========================================
+   5. BUTTONS (Nút bấm)
+   ========================================= */
+.btn-primary {
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    padding: 0.6rem 1.2rem;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+    .btn-primary:hover {
+        background-color: var(--primary-hover);
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px rgba(37, 99, 235, 0.2);
+    }
+
+.btn-outline {
+    border: 1.5px solid var(--border-color);
+    background: transparent;
+    border-radius: 8px;
+    padding: 0.6rem 1.2rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+    .btn-outline:hover {
+        background: var(--bg-color);
+        border-color: var(--text-main);
+    }
+
+/* =========================================
+   6. UTILITIES & BRANDS (Công cụ & Logo)
+   ========================================= */
+.fw-600 {
+    font-weight: 600;
+}
+
+/* Hiệu ứng cho logo các hãng đồng hành (chống đè chữ) */
+.brand-icon {
+    color: #6c757d;
+    opacity: 0.6;
+    filter: grayscale(100%);
+    transition: all 0.3s ease-in-out;
+    cursor: pointer;
+    line-height: 1; /* Quan trọng: Ngăn icon chiếm chiều cao sai */
+}
+
+    .brand-icon:hover {
+        opacity: 1;
+        filter: grayscale(0%);
+        transform: scale(1.15);
+    }
+
+/* Hiện màu gốc của từng hãng khi di chuột vào */
+.fa-apple:hover {
+    color: #000000;
+}
+
+.fa-microsoft:hover {
+    color: #00a4ef;
+}
+
+.fa-google:hover {
+    color: #db4437;
+}
+
+.fa-amazon:hover {
+    color: #ff9900;
+}
+
+.fa-sony:hover {
+    color: #000000;
+}

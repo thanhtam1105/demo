@@ -1,0 +1,63 @@
+@{
+    ViewData["Title"] = "TechStore - Modern Gadgets";
+}
+
+<div class="hero">
+    <div class="container text-center">
+        <span class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill mb-4 fw-600">NEW ARRIVAL 2026</span>
+        <h1 class="display-3 fw-bold mb-4">Trải nghiệm Công nghệ <br><span class="text-primary">Đẳng cấp Thế giới</span></h1>
+        <p class="lead text-muted mb-5 mx-auto" style="max-width: 600px;">
+            TechStore mang đến những sản phẩm công nghệ tiên tiến nhất với thiết kế tinh xảo và hiệu năng mạnh mẽ. 
+            Khám phá ngay bộ sưu tập mới nhất hôm nay.
+        </p>
+        <div class="d-flex justify-content-center gap-3">
+            <a asp-controller="Product" asp-action="Index" class="btn btn-primary btn-lg px-5 py-3 fs-6">
+                <i class="fa-solid fa-cart-shopping me-2"></i>Mua sắm ngay
+            </a>
+            <a href="#" class="btn btn-outline btn-lg px-5 py-3 fs-6">
+                Tìm hiểu thêm
+            </a>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mt-2">
+    <div class="col-md-4">
+        <div class="card border-0 bg-white p-4 text-center rounded-4 shadow-sm h-100">
+            <div class="bg-primary-subtle rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-4" style="width: 70px; height: 70px;">
+                <i class="fa-solid fa-truck-fast fa-2x text-primary"></i>
+            </div>
+            <h5 class="fw-bold">Giao hàng siêu tốc</h5>
+            <p class="text-muted small mb-0">Miễn phí giao hàng cho tất cả các đơn hàng trên 2 triệu đồng trong vòng 24h.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card border-0 bg-white p-4 text-center rounded-4 shadow-sm h-100">
+            <div class="bg-success-subtle rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-4" style="width: 70px; height: 70px;">
+                <i class="fa-solid fa-shield-check fa-2x text-success"></i>
+            </div>
+            <h5 class="fw-bold">Bảo hành 2 năm</h5>
+            <p class="text-muted small mb-0">Cam kết bảo hành chính hãng và hỗ trợ kỹ thuật tận nơi trọn đời sản phẩm.</p>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card border-0 bg-white p-4 text-center rounded-4 shadow-sm h-100">
+            <div class="bg-warning-subtle rounded-circle d-inline-flex align-items-center justify-content-center mx-auto mb-4" style="width: 70px; height: 70px;">
+                <i class="fa-solid fa-rotate-left fa-2x text-warning"></i>
+            </div>
+            <h5 class="fw-bold">Đổi trả 30 ngày</h5>
+            <p class="text-muted small mb-0">Hỗ trợ đổi trả sản phẩm lỗi hoặc không ưng ý hoàn toàn miễn phí trong 30 ngày.</p>
+        </div>
+    </div>
+</div>
+
+<div class="mt-5 pt-5 text-center">
+    <h2 class="fw-bold mb-4">Các thương hiệu đồng hành</h2>
+    <div class="d-flex flex-wrap justify-content-center gap-5 opacity-50 grayscale">
+        <i class="fa-brands fa-apple fa-4x"></i>
+        <i class="fa-brands fa-microsoft fa-4x"></i>
+        <i class="fa-brands fa-google fa-4x"></i>
+        <i class="fa-brands fa-amazon fa-4x"></i>
+        <i class="fa-brands fa-sony fa-4x"></i>
+    </div>
+</div>

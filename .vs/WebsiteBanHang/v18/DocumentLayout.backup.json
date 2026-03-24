@@ -1,0 +1,383 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\models\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\repositories\\mockproductreposity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\repositories\\mockproductreposity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\repositories\\mockcategoryreposity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\repositories\\mockcategoryreposity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\views\\product\\display.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\views\\product\\display.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\repositories\\icategoryreposity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\repositories\\icategoryreposity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|c:\\users\\thanh\\downloads\\websitebanhang\\websitebanhang\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2DB950CB-A05B-483B-9DE7-7E86C2D298AF}|WebsiteBanHang\\WebsiteBanHang.csproj|solutionrelative:websitebanhang\\views\\product\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 516,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:3:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:7:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:4:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Models\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Models\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Models\\ApplicationDbContext.cs",
+              "RelativeToolTip": "WebsiteBanHang\\Models\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T10:09:19.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "WebsiteBanHang\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAIoAAAAAAAAAAAAAAOUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-22T09:08:29.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Program.cs",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Program.cs",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Program.cs",
+              "RelativeToolTip": "WebsiteBanHang\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:24:13.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ICategoryReposity.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Repositories\\ICategoryReposity.cs",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Repositories\\ICategoryReposity.cs",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Repositories\\ICategoryReposity.cs",
+              "RelativeToolTip": "WebsiteBanHang\\Repositories\\ICategoryReposity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:24:13.382Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\appsettings.json",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\appsettings.json",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\appsettings.json",
+              "RelativeToolTip": "WebsiteBanHang\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-21T10:24:13.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Models\\Product.cs",
+              "RelativeToolTip": "WebsiteBanHang\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:24:13.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Properties\\launchSettings.json",
+              "RelativeToolTip": "WebsiteBanHang\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-22T10:53:09.409Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "WebsiteBanHang\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAswD0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T10:24:13.376Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MockProductReposity.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Repositories\\MockProductReposity.cs",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Repositories\\MockProductReposity.cs",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Repositories\\MockProductReposity.cs",
+              "RelativeToolTip": "WebsiteBanHang\\Repositories\\MockProductReposity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:24:13.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "WebsiteBanHang\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAswFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T10:24:13.385Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Display.cshtml",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Product\\Display.cshtml",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Views\\Product\\Display.cshtml",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Product\\Display.cshtml",
+              "RelativeToolTip": "WebsiteBanHang\\Views\\Product\\Display.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T10:24:13.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebsiteBanHang\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-22T09:26:52.702Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Product\\Delete.cshtml",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Views\\Product\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Product\\Delete.cshtml",
+              "RelativeToolTip": "WebsiteBanHang\\Views\\Product\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T10:24:13.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Views\\Product\\Update.cshtml",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "WebsiteBanHang\\Views\\Product\\Update.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T10:24:13.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Product\\Add.cshtml",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Views\\Product\\Add.cshtml",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Views\\Product\\Add.cshtml",
+              "RelativeToolTip": "WebsiteBanHang\\Views\\Product\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-21T10:24:13.303Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Repositories\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "WebsiteBanHang\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:24:13.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "MockCategoryReposity.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Repositories\\MockCategoryReposity.cs",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Repositories\\MockCategoryReposity.cs",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Repositories\\MockCategoryReposity.cs",
+              "RelativeToolTip": "WebsiteBanHang\\Repositories\\MockCategoryReposity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:24:13.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WebsiteBanHang\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:24:13.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Models\\Category.cs",
+              "RelativeToolTip": "WebsiteBanHang\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:24:13.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebsiteBanHang\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\thanh\\Downloads\\WebsiteBanHang\\WebsiteBanHang\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebsiteBanHang\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAA3wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T10:24:13.55Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 165,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

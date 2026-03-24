@@ -1,0 +1,70 @@
+@model WebsiteBanHang.Models.Product
+@{
+    ViewData["Title"] = "Chi tiết sản phẩm";
+}
+
+<div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+    <div class="row g-0">
+        <div class="col-md-6 bg-light">
+            <div class="h-100 d-flex align-items-center justify-content-center p-5">
+                @if (!string.IsNullOrEmpty(Model.ImageUrl))
+                {
+                    <img src="@Model.ImageUrl" alt="@Model.Name" class="img-fluid rounded-4 shadow-sm" style="max-height: 400px; object-fit: contain;">
+                }
+                else
+                {
+                    <div class="text-center text-muted">
+                        <i class="fa-solid fa-image fa-6x mb-3 opacity-25"></i>
+                        <p>Chưa có hình ảnh</p>
+                    </div>
+                }
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card-body p-4 p-md-5 h-100 d-flex flex-column">
+                <div class="mb-2">
+                    <span class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill fw-600">ID: #@Model.Id</span>
+                </div>
+                <h1 class="display-5 fw-bold mb-3">@Model.Name</h1>
+                <div class="mb-4">
+                    <span class="h2 fw-800 text-primary">@Model.Price.ToString("C0")</span>
+                </div>
+                
+                <div class="mb-5">
+                    <h6 class="text-uppercase fw-600 small text-muted mb-2">Mô tả sản phẩm</h6>
+                    <p class="text-secondary" style="white-space: pre-line; line-height: 1.8;">
+                        @Model.Description
+                    </p>
+                </div>
+
+                <div class="mt-auto pt-4 border-top">
+                    <div class="d-flex gap-3">
+                        <a asp-action="Update" asp-route-id="@Model.Id" class="btn btn-primary btn-lg px-5">
+                            <i class="fa-solid fa-pen-to-square me-2"></i>Chỉnh sửa
+                        </a>
+                        <a asp-action="Index" class="btn btn-light btn-lg px-4 border">
+                            Quay lại danh sách
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (Model.ImageUrls != null && Model.ImageUrls.Any())
+{
+    <div class="mt-5">
+        <h4 class="fw-bold mb-4">Hình ảnh bổ sung</h4>
+        <div class="row g-3">
+            @foreach (var url in Model.ImageUrls)
+            {
+                <div class="col-6 col-md-3">
+                    <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                        <img src="@url" class="img-fluid" style="height: 200px; object-fit: cover;">
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+}
